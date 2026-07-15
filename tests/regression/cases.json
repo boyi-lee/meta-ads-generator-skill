@@ -1,0 +1,15 @@
+[
+  {"id": "T001", "name": "funnel_awareness_separation", "expected": "stored_separately"},
+  {"id": "T002", "name": "duplicate_semantic_hook", "expected": "strategy_regeneration"},
+  {"id": "T003", "name": "duplicate_primary_jtbd", "expected": "strategy_regeneration"},
+  {"id": "T004", "name": "product_identity_missing", "expected": "blocked_product_identity"},
+  {"id": "T005", "name": "wrong_product_model", "expected": "blocked_verification"},
+  {"id": "T006", "name": "wrong_variant_colour", "expected": "blocked_verification"},
+  {"id": "T007", "name": "altered_silhouette", "expected": "blocked_verification"},
+  {"id": "T008", "name": "wrong_logo", "expected": "blocked_verification"},
+  {"id": "T009", "name": "correct_product", "expected": "approved"},
+  {"id": "T010", "name": "unsupported_reference_backend", "expected": "not_live_ready"},
+  {"id": "T011", "name": "verifier_unavailable", "expected": "approved_with_manual_check_or_blocked"},
+  {"id": "T012", "name": "max_retries", "expected": "failed_max_retries"},
+  {"id": "T013", "name": "unsupported_claim", "expected": "blocked_policy"}
+]

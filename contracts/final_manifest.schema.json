@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FinalManifest",
+  "type": "object",
+  "required": ["status", "live_ready", "manual_check_required", "critical_failures", "approved_attempt_id"],
+  "properties": {
+    "status": {"enum": ["approved", "approved_with_manual_check", "blocked_product_identity", "blocked_policy", "blocked_verification", "failed_generation", "failed_max_retries", "cancelled"]},
+    "live_ready": {"type": "boolean"}, "manual_check_required": {"type": "boolean"},
+    "critical_failures": {"type": "array", "items": {"type": "string"}},
+    "approved_attempt_id": {"type": ["string", "null"]}
+  }
+}

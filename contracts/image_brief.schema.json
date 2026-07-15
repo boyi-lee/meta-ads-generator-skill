@@ -1,0 +1,7 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ImageBrief",
+  "type": "object",
+  "required": ["creative_id", "product_identity_id", "creative_dna", "claim_evidence", "approved"],
+  "properties": {"creative_id": {"type": "string"}, "product_identity_id": {"type": "string"}, "creative_dna": {"type": "object"}, "claim_evidence": {"type": "array"}, "approved": {"const": true}}
+}

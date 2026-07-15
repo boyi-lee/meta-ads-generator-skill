@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VerificationReport",
+  "type": "object",
+  "required": ["attempt_id", "product_identity_id", "verdict", "confidence", "critical_mismatches", "attribute_checks", "repairability"],
+  "properties": {
+    "attempt_id": {"type": "string"}, "product_identity_id": {"type": "string"},
+    "verdict": {"enum": ["pass", "fail", "manual_review"]},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+    "matched_product_identity_id": {"type": ["string", "null"]},
+    "competing_candidate_id": {"type": ["string", "null"]},
+    "critical_mismatches": {"type": "array", "items": {"type": "string"}},
+    "attribute_checks": {"type": "array"},
+    "repairability": {"enum": ["prompt_repairable", "reference_repairable", "backend_limitation", "source_ambiguous", "policy_or_claim_issue", "non_repairable"]},
+    "repair_instructions": {"type": "array", "items": {"type": "string"}}
+  }
+}

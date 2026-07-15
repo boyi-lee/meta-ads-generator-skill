@@ -1,5 +1,15 @@
 # Backend — kie.ai
 
+## Capability contract
+
+Capability depends on the selected model. Record the verified value in the generation manifest before use:
+
+```json
+{"supports_image_reference": "model-dependent", "supports_multiple_references": "model-dependent", "supports_text_rendering": "model-dependent", "supports_seed": "model-dependent"}
+```
+
+If image reference is unsupported, the Final Gate must not auto-set `live_ready: true`.
+
 For each approved concept, hit the kie.ai image API one at a time.
 
 ## Endpoint

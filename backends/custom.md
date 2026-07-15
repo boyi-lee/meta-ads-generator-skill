@@ -1,5 +1,15 @@
 # Backend — Custom (OpenAI-compatible)
 
+## Capability contract
+
+Capabilities are provider/model dependent and must be supplied before generation:
+
+```json
+{"supports_image_reference": false, "supports_multiple_references": false, "supports_text_rendering": false, "supports_seed": false}
+```
+
+The conservative default is false. A false image-reference capability forces manual checking and `live_ready: false`.
+
 For users who want to use a third-party provider (Together, Fireworks, Replicate's OpenAI-compatible endpoint, self-hosted ComfyUI gateways, OpenRouter, etc.).
 
 ## Endpoint
