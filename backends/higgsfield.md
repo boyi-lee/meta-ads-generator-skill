@@ -1,5 +1,13 @@
 # Backend — Higgsfield MCP
 
+## Capability contract
+
+```json
+{"supports_image_reference": true, "supports_multiple_references": true, "supports_text_rendering": true, "supports_seed": false}
+```
+
+Verify the connected MCP tool schema at runtime; do not assume a field name from this document.
+
 For each approved concept, call the Higgsfield image generation tool one at a time.
 
 ## Reference upload

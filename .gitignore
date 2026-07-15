@@ -1,1 +1,8 @@
 config.json
+.env
+.env.*
+!config.example.json
+outputs/
+test-results/
+__pycache__/
+*.pyc

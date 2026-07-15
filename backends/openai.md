@@ -1,5 +1,13 @@
 # Backend — OpenAI Direct
 
+## Capability contract
+
+```json
+{"supports_image_reference": true, "supports_multiple_references": true, "supports_text_rendering": true, "supports_seed": false}
+```
+
+Generation credentials must come from `OPENAI_API_KEY`; never write them to `config.json`.
+
 For each approved concept, hit the OpenAI Images API one at a time.
 
 ## Endpoint

@@ -1,12 +1,29 @@
 {
-  "backend": "higgsfield",
-  "kie_api_key": "kie-...",
-  "kie_model": "gpt-image-1",
-  "openai_api_key": "sk-...",
-  "openai_model": "gpt-image-1",
-  "custom_base_url": "https://api.together.xyz/v1",
-  "custom_api_key": "...",
-  "custom_model": "black-forest-labs/FLUX.1-schnell",
-  "reference_ads_folder": "~/meta-ads-generator-references",
-  "output_folder": "~/meta-ads-generator-output"
+  "generation_backend": {
+    "provider": "openai",
+    "model": "${IMAGE_GENERATION_MODEL}",
+    "credential_env": "OPENAI_API_KEY"
+  },
+  "verification_backend": {
+    "provider": "openai",
+    "model": "${IMAGE_VERIFICATION_MODEL}",
+    "credential_env": "OPENAI_API_KEY"
+  },
+  "paths": {
+    "reference_ads_folder": "~/meta-ads-generator-references",
+    "output_folder": "~/meta-ads-generator-output"
+  },
+  "verification": {
+    "enabled": true,
+    "minimum_confidence": 0.85,
+    "critical_mismatches_allowed": 0,
+    "image_max_attempts_per_concept": 3,
+    "require_reference_conditioning_for_live_ready": true,
+    "manual_review_when_verifier_unavailable": true
+  },
+  "deduplication": {
+    "semantic_similarity_threshold": 0.72,
+    "max_shared_primary_dimensions": 2,
+    "strategy_max_iterations": 3
+  }
 }

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CreativeDNA",
+  "type": "object",
+  "required": ["creative_id", "funnel", "awareness", "primary_jtbd", "maslow", "persuasion", "behavioural_principle", "proof_type", "message_angle", "visual_pattern", "cta_role"],
+  "properties": {
+    "creative_id": {"type": "string"},
+    "funnel": {"enum": ["TOFU", "MOFU", "BOFU"]},
+    "awareness": {"enum": ["unaware", "problem_aware", "solution_aware", "product_aware", "most_aware"]},
+    "primary_jtbd": {"type": "string", "minLength": 1},
+    "maslow": {"enum": ["safety", "belonging", "esteem", "self_actualisation"]},
+    "persuasion": {"enum": ["authority", "social_proof", "scarcity", "unity", "reciprocity", "consistency"]},
+    "behavioural_principle": {"type": "string"},
+    "proof_type": {"type": "string"},
+    "message_angle": {"type": "string"},
+    "visual_pattern": {"type": "string"},
+    "cta_role": {"type": "string"},
+    "product_identity_id": {"type": "string"},
+    "source_evidence": {"type": "array", "items": {"type": "string"}}
+  }
+}
